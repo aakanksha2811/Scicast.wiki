@@ -1,4 +1,4 @@
-Welcome to the Scicast wiki!
+Welcome to the WE R Scicast wiki!
 
 The importance of the ability to accurately forecast outcomes of key issues in science and technology should be obvious to the majority of individuals. What is not as obvious is how one would accomplish this feat. SciCast was designed for this purpose. SciCast is a research project, which according to its website, is “run by George Mason University and sponsored by the U.S. Government to forecast the outcomes of key issues in science and technology.” The concept of SciCast is built around the notion that information collected from many informed individuals is often better at forecasting an outcome than that same information collected from a handful of experts in the subject. This concept is often referred to as crowdsourcing. Users who wish to participate must first register with scicast.org, after which they can begin making forecasts. Once an individual has registered for SciCast, he or she is then free to search through questions on the site and make forecasts on those questions as desired.
 
